@@ -111,4 +111,9 @@ http://192.168.1.100:8192/
 
 ## License
 
-MIT
+GPL-3.0-or-later
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This project is licensed under the GNU General Public License v3.0 or later.
+See [LICENSE](LICENSE) for the full license text.
